@@ -1,5 +1,5 @@
 {
-    "name": "helsingborg-stad/modularity-timeline",
+    "name": "municipio-lts/wp-plugin-modularity-timeline-2024",
     "description": "A module to display a timeline.",
     "type": "wordpress-plugin",
     "license": "MIT",
@@ -7,14 +7,38 @@
         {
             "name": "Jonatan Hanson",
             "email": "jonatan.hanson@hiq.se"
+        },
+        {
+            "name": "Whitespace",
+            "email": "code@whitespace.se"
         }
     ],
     "minimum-stability": "stable",
-    "require": {},
+    "extra": {
+        "installer-name": "modularity-contact-banner",
+        "installer-paths": {
+            "vendor/{$vendor}/{$name}/": [
+                "vendor:wpackagist-plugin",
+                "type:wordpress-plugin",
+                "type:wordpress-muplugin"
+            ]
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true
+        }
+    },
+    "require": {
+        "composer/installers": "~2.2"
+    },
+    "require-dev": {
+        "10up/wp_mock": "dev-trunk#1.0.1",
+        "php-mock/php-mock-mockery": "^1.4"
+    },
     "autoload": {
         "psr-4": {
             "ModularityTimeline\\": "source/php/"
         }
-    },
-    "version": "4.0.1"
+    }
 }
