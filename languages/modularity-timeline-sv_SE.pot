@@ -1,0 +1,139 @@
+# Copyright (C) 2024 Jonatan Hanson
+# This file is distributed under the MIT.
+msgid ""
+msgstr ""
+"Project-Id-Version: Modularity Timeline 4.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-plugin-modularity-timeline-2024\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-08-23T12:33:33+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: modularity-timeline\n"
+
+#. Plugin Name of the plugin
+#: modularity-timeline.php
+msgid "Modularity Timeline"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: modularity-timeline.php
+msgid "https://github.com/helsingborg-stad/modularity-timeline.git"
+msgstr ""
+
+#. Description of the plugin
+#: modularity-timeline.php
+msgid "A module to display a timeline."
+msgstr ""
+
+#. Author of the plugin
+#: modularity-timeline.php
+msgid "Jonatan Hanson"
+msgstr ""
+
+#. Author URI of the plugin
+#: modularity-timeline.php
+msgid "https://github.com/helsingborg-stad"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:8
+#: source/php/Module/Timeline.php:15
+msgid "Timeline"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:12
+msgid "format"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:23
+msgid "Show time instead of date"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:26
+#: source/php/AcfFields/php/timeline.php:31
+msgid "Date format"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:27
+#: source/php/AcfFields/php/timeline.php:67
+msgid "Timestamp format"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:51
+msgid "Day Month Year"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:52
+msgid "Day Month"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:53
+msgid "Month Year"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:54
+msgid "Year"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:55
+msgid "Month"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:56
+msgid "Day"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:61
+msgid "dmy:Day-Month-Year"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:87
+msgid "Hour minutes"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:92
+msgid "Hi:Hour-minutes"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:98
+msgid "Timeline events"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:117
+msgid "Title"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:136
+msgid "Content"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:155
+msgid "Link"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:158
+msgid "Add a link to this event"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:174
+msgid "Date"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:199
+msgid "Timestamp"
+msgstr ""
+
+#: source/php/AcfFields/php/timeline.php:223
+msgid "Image"
+msgstr ""
+
+#: source/php/Module/Timeline.php:16
+msgid "Timelines"
+msgstr ""
+
+#: source/php/Module/Timeline.php:17
+msgid "Display a timeline"
+msgstr ""

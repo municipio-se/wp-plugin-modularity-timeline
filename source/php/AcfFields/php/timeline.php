@@ -1,7 +1,9 @@
 <?php 
 
-if (function_exists('acf_add_local_field_group')) {
-    acf_add_local_field_group(array(
+
+if (function_exists('acf_add_local_field_group')) {
+
+    acf_add_local_field_group(array(
     'key' => 'group_59ede2f88a7b5',
     'title' => __('Timeline', 'modularity-timeline'),
     'fields' => array(
@@ -48,7 +50,10 @@
             'choices' => array(
                 'dmy' => __('Day Month Year', 'modularity-timeline'),
                 'dm' => __('Day Month', 'modularity-timeline'),
+                'my' => __('Month Year', 'modularity-timeline'),
                 'y' => __('Year', 'modularity-timeline'),
+                'm' => __('Month', 'modularity-timeline'),
+                'd' => __('Day', 'modularity-timeline'),
             ),
             'allow_null' => 0,
             'other_choice' => 0,
@@ -90,7 +95,7 @@
         ),
         3 => array(
             'key' => 'field_59ede30ef0d63',
-            'label' => __('Tidslinjehändelser', 'modularity-timeline'),
+            'label' => __('Timeline events', 'modularity-timeline'),
             'name' => 'timeline_events',
             'type' => 'repeater',
             'instructions' => '',
@@ -261,4 +266,5 @@
     'description' => '',
     'show_in_rest' => 0,
 ));
-}
+
+}

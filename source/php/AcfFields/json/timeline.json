@@ -45,7 +45,10 @@
             "choices": {
                 "dmy": "Day Month Year",
                 "dm": "Day Month",
-                "y": "Year"
+                "my": "Month Year",
+                "y": "Year",
+                "m": "Month",
+                "d": "Day"
             },
             "allow_null": 0,
             "other_choice": 0,
@@ -258,4 +261,4 @@
     "description": "",
     "show_in_rest": 0
 }]
-
+
