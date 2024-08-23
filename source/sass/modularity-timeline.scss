@@ -1,0 +1,18 @@
+
+.c-typography.timeline-title.c-typography__variant--h2 {
+    margin: 24px 0;
+}
+
+.c-timeline__event .c-timeline__marker {
+    background-color: var(--color-primary);
+}
+
+.c-timeline:after {
+    background-color: var(--color-primary);
+}
+
+.c-timeline {
+@media screen and (max-width: 896px) {
+    margin-left: 21px;
+}
+}

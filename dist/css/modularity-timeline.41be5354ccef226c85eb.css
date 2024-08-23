@@ -1,0 +1,22 @@
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[0].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[0].use[3]!./node_modules/import-glob-loader/index.js!./source/sass/modularity-timeline.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************/
+.c-typography.timeline-title.c-typography__variant--h2 {
+  margin: 24px 0;
+}
+
+.c-timeline__event .c-timeline__marker {
+  background-color: var(--color-primary);
+}
+
+.c-timeline:after {
+  background-color: var(--color-primary);
+}
+
+@media screen and (max-width: 896px) {
+  .c-timeline {
+    margin-left: 21px;
+  }
+}
+
+/*# sourceMappingURL=modularity-timeline.41be5354ccef226c85eb.css.map*/

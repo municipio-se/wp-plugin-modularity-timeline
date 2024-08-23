@@ -77,6 +77,19 @@ class Timeline extends \Modularity\Module
         }
     }
 
+       /**
+     * Style - Register & adding css
+     * @return void
+     */
+    public function style()
+    {
+        wp_register_style(
+            'modularity-timeline-css',
+            MODULARITY_TIMELINE_URL . '/dist/' . CacheBust::name('css/modularity-timeline.css')
+        );
+        wp_enqueue_style('modularity-timeline-css');
+    }
+
     /**
      * Available "magic" methods for modules:
      * init()            What to do on initialization (if you must, use __construct with care, this will probably break stuff!!)
