@@ -15,7 +15,7 @@
     ],
     "minimum-stability": "stable",
     "extra": {
-        "installer-name": "modularity-contact-banner",
+        "installer-name": "modularity-timeline",
         "installer-paths": {
             "vendor/{$vendor}/{$name}/": [
                 "vendor:wpackagist-plugin",
