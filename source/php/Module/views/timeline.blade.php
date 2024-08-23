@@ -3,7 +3,7 @@
 		@typography([
 			'element' => 'h2',
 			"classList" => [
-                            "timeline-title"
+                            "module-title"
                         ]
 		])
 			{!! apply_filters('the_title', $post_title) !!}
