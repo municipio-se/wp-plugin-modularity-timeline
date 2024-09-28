@@ -41,15 +41,6 @@ class Timeline extends \Modularity\Module
     }
 
     /**
-     * Blade Template
-     * @return string
-     */
-    public function template(): string
-    {
-        return 'timeline.blade.php';
-    }
-
-    /**
      * Return formatted date within span
      * @param  int    $id   Module ID
      * @param  string $date Timeline event date
