@@ -4,24 +4,9 @@ This plugin is an LTS version of the [Modularity Timeline plugin v4.0.1](https:/
 
 ## Installation
 
-1. Add the following to your `composer.json` file:
-   ```json
-   {
-     "repositories": [
-       {
-         "type": "vcs",
-         "url": "https://github.com/municipio-lts/wp-plugin-modularity-timeline-2024.git",
-         "only": [
-           "municipio-lts/wp-plugin-modularity-timeline-2024"
-         ],
-         "no-api": true
-       },
-     ]
-   }
-   ```
-2. Install the package:
+1. Install the package:
    ```bash
-   composer require municipio-lts/wp-plugin-modularity-timeline-2024:dev-main
+   composer require municipio/wp-plugin-modularity-timeline
    ```
-3. Activate the plugin in WordPress.
-4. Activate the module under _Modularity → Options_.
+2. Activate the plugin in WordPress.
+3. Activate the module under _Modularity → Options_.
