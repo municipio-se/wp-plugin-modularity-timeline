@@ -1,5 +1,5 @@
 {
-    "name": "municipio-lts/wp-plugin-modularity-timeline-2024",
+    "name": "municipio/wp-plugin-modularity-timeline",
     "description": "A module to display a timeline.",
     "type": "wordpress-plugin",
     "license": "MIT",
